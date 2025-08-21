@@ -1,10 +1,23 @@
 ﻿using H2OOP;
 
+void SayHello()
+{
+    Console.WriteLine("Hello world!");
+}
+
+void printCompliment()
+{
+    Console.WriteLine("You rock!");
+}
+
+Action sayCompliment = printCompliment;
+
 List<Keybinding> shortcuts = [
-    new(ConsoleKey.D1),
-    new(ConsoleKey.D2),
-    new(ConsoleKey.D3)
+    new(ConsoleKey.D1), //Add SayHello
+    new(ConsoleKey.D2), //Add sayCompliment function pointer
+    new(ConsoleKey.D3) //Add anonymous lambda function pointer
 ];
+
 
 ConsoleKey? key = null;
 do
